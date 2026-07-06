@@ -7,6 +7,12 @@ SendMode Input
 !sc039::PostMessage, 0x50, 2, 0,, A 
 
 ;======================================================
+; Disable system menu by Alt
+;======================================================
+~LAlt::Send {Blind}{vkE8}
+~RAlt::Send {Blind}{vkE8}
+
+;======================================================
 ;Hotkeys cmd+{Key}: 
 ;  Undo, Cut, Copy, Paste, Save, Find
 ;======================================================
@@ -94,7 +100,7 @@ return
 +!Left::Send, +^{Left}
 +!Right::Send, +^{Right}
 +!Up::Send, +^{Up}
-+^!Down::Send, +^{Down}
++!Down::Send, +^{Down}
 
 
 CheckRus(rus,eng)
