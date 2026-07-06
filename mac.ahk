@@ -1,4 +1,4 @@
-﻿SendMode Input
+SendMode Input
 
 ;==========================================
 ;Switch language cmd+Shift+Space
@@ -85,6 +85,16 @@ return
 +^Right::Send, +{End}
 +^Up::Send, +^{Home}
 +^Down::Send, +^{End}
+
+!Left::Send, ^{Left}
+!Right::Send, ^{Right}
+!Up::Send, ^{Up}
+!Down::Send, ^{Down}
+
++!Left::Send, +^{Left}
++!Right::Send, +^{Right}
++!Up::Send, +^{Up}
++^!Down::Send, +^{Down}
 
 
 CheckRus(rus,eng)
